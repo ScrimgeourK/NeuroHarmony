@@ -245,7 +245,7 @@ h3 { font-size: 1.2rem; }
 }
 
 /* Links to the information pages */
-.topic-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.topic-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .topic-grid a {
   display: block;
   height: 100%;
@@ -356,6 +356,9 @@ h3 { font-size: 1.2rem; }
 .two-lists > div { padding: 20px; border-radius: 14px; background: var(--blush-soft); }
 .two-lists > div + div { background: #eff6f3; }
 .two-lists h3 { margin-bottom: 8px; }
+
+.help-now { margin-top: 28px; padding: 20px; border: 1px solid var(--blush); border-left: 5px solid var(--rose); border-radius: 14px; background: var(--blush-soft); }
+.help-now p { margin-top: 6px; }
 
 .page-aside { display: grid; gap: 24px; }
 .page-aside h2 { font-size: 1.3rem; }

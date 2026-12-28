@@ -1,24 +1,37 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-ZA">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>NeuroHarmony | MNRI Therapy</title>
-  <link rel="stylesheet" href="styles.css">
+  <title>NeuroHarmony | MNRI Therapy in Pretoria</title>
+  <meta name="description" content="Gentle MNRI® reflex integration in Pretoria, helping children and adults regulate, connect and thrive. Support for autism, ADHD and sensory processing differences.">
+  <meta name="theme-color" content="#fbf2f5">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="NeuroHarmony | MNRI Therapy in Pretoria">
+  <meta property="og:description" content="Gentle MNRI® reflex integration in Pretoria, helping children and adults regulate, connect and thrive. Support for autism, ADHD and sensory processing differences.">
+  <!-- Link previews need the full web address here, e.g. https://your-domain/assets/logo.jpg -->
+  <meta property="og:image" content="assets/logo.jpg">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
-
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&amp;family=Nunito:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
 </head>
-<body>
+<body id="home">
+  <a class="skip-link" href="#main">Skip to content</a>
 
   <!-- HEADER -->
-  <header>
-    <div class="nav-inner">
-      <div class="logo">
-        <img src="assets/logo.jpg" alt="NeuroHarmony Logo" class="logo-image">
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#home">
+        <img src="assets/logo-mark.jpg" alt="" width="48" height="48">
         <span>NeuroHarmony</span>
-      </div>
-      <nav>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
         <ul>
           <li><a href="#home">Home</a></li>
           <li><a href="#about">About</a></li>
@@ -26,289 +39,209 @@
           <li><a href="#services">Services</a></li>
           <li><a href="#testimonials">Testimonials</a></li>
         </ul>
+        <a href="#contact" class="btn btn-primary btn-small">Book a Consultation</a>
       </nav>
-      <a href="#contact" class="nav-btn">Book a Consultation</a>
     </div>
   </header>
 
-  <!-- HERO -->
-  <section class="hero" id="home" style="padding: 3rem 2rem; min-height: 40vh;">
-    <div class="hero-content">
-      <div class="hero-main-logo">
-        <img src="assets/logo.jpg" alt="NeuroHarmony Logo" class="hero-main-logo-image">
-      </div>
-    </div>
-  </section>
-
-  <!-- ABOUT -->
-  <section class="section about-section" id="about" style="padding: 1.5rem 2rem;">
-    <div class="about-content" style="display: flex; align-items: flex-start; gap: 2rem; max-width: 1200px; margin: 0 auto;">
-      <div class="about-text" style="flex: 1;">
-        <h2>About Me</h2>
-        <p class="about-lead">
-          Hi, I'm Natasha Kraljevic-Scrimgeour, the founder of NeuroHarmony. I am a school counselor, MNRI® Specialist (CIT), and a mom to a wonderful neurodivergent daughter who has been my biggest teacher and inspiration.
-        </p>
-        <p>
-          My journey with Masgutova Neurosensorimotor Reflex Integration (MNRI®) began when I was searching for answers and support for my own child. Experiencing firsthand the incredible changes MNRI® brought into her life, I felt deeply called to share this powerful method with other families.
-        </p>
-        <p>
-          With a background in psychology, education, and counseling, I bring together professional knowledge and personal experience to create a safe, compassionate space for children and adults. At NeuroHarmony, my mission is to support individuals in unlocking their full potential—helping them regulate, connect, and thrive through the integration of primary reflex patterns.
-        </p>
-        <p>
-          I believe every person deserves to feel seen, understood, and empowered. Through MNRI®, I aim to guide families on a journey of hope, growth, and harmony.
-        </p>
-      </div>
-      <div class="about-image" style="flex: 0 0 300px;">
-        <img src="assets/Natasha.jpeg" alt="Natasha Kraljevic-Scrimgeour - MNRI Specialist" style="width: 300px; height: 400px; object-fit: cover; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.2);">
-      </div>
-    </div>
-  </section>
-
-  <!-- WHAT IS MNRI -->
-  <section class="section mnri-section" id="mnri" style="padding: 2rem;">
-    <div class="mnri-row">
-      <div class="mnri-col">
-        <h3>What is MNRI?</h3>
-        <p>
-          MNRI (Masgutova Neurosensorimotor Reflex Integration) helps rebuild and integrate primary reflex patterns to support development, emotional regulation, and sensory processing.<br><br>
-          This gentle, evidence-based approach works with the body's natural reflex patterns to improve neurological function, emotional stability, and overall well-being in children with autism, ADHD, and sensory processing differences.
-        </p>
-      </div>
-      <div class="mnri-benefits-card">
-        <div class="mnri-icon">
-          <svg width="64" height="64" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-            <ellipse cx="32" cy="32" rx="23" ry="23" fill="none"/>
-            <path d="M32 55V41"/>
-            <path d="M32 41c3-2 4.5-5 4.5-8V23.5A2.5 2.5 0 0034 21a2.5 2.5 0 00-2 2.5V33c0 3 1.5 6 4.5 8z"/>
-            <path d="M32 41c-3-2-4.5-5-4.5-8V23.5A2.5 2.5 0 0130 21a2.5 2.5 0 012 2.5V33c0 3-1.5 6-4.5 8z"/>
-            <path d="M24 29v-2a3 3 0 016 0v2m8 0v-2a3 3 0 00-6 0v2"/>
-          </svg>
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <img class="hero-logo" src="assets/logo-hero.jpg" alt="NeuroHarmony logo" width="910" height="572">
+        <div class="hero-text">
+          <p class="hero-place">MNRI® therapy in Pretoria</p>
+          <h1><span>Empowering Growth,</span> <span>Embracing Change</span></h1>
+          <p class="hero-lead">Gentle reflex integration that helps children and adults regulate, connect and thrive, including support for autism, ADHD and sensory processing differences.</p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">Book a Consultation</a>
+            <a href="tel:+27722149650" class="btn btn-outline"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call 072 214 9650</a>
+          </div>
         </div>
-        <h4>MNRI Therapy Benefits</h4>
-        <p>
-          Gentle reflex integration that supports natural development, emotional regulation, and sensory processing for lasting positive change.
-        </p>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- SERVICES -->
-  <section class="section services-section" id="services" style="padding: 2rem;">
-    <h2>Our Specialized Services</h2>
-    <p class="services-lead">
-      Comprehensive MNRI therapy programs designed to support children with autism, ADHD, and sensory processing needs.
-    </p>
-    <div class="services-cards">
-      <div class="service-card">
-        <div class="service-icon pink-bg">
-          <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
-            <circle cx="18" cy="18" r="18" fill="#f1d3dc"/>
-            <path d="M10 18h16M18 10v16" stroke="#d89baa" stroke-width="2" stroke-linecap="round"/>
-          </svg>
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="wrap">
+        <div class="panel about-panel">
+          <img class="about-photo" src="assets/natasha-portrait.jpg" alt="Natasha Kraljevic-Scrimgeour, founder of NeuroHarmony, holding a NeuroHarmony mug" width="760" height="924" loading="lazy">
+          <div class="about-text">
+            <h2>About Me</h2>
+            <p class="about-lead">Hi, I'm Natasha Kraljevic-Scrimgeour, the founder of NeuroHarmony. I am a school counselor, MNRI® Specialist (CIT), and a mom to a wonderful neurodivergent daughter who has been my biggest teacher and inspiration.</p>
+            <p>My journey with Masgutova Neurosensorimotor Reflex Integration (MNRI®) began when I was searching for answers and support for my own child. Experiencing firsthand the incredible changes MNRI® brought into her life, I felt deeply called to share this powerful method with other families.</p>
+            <p>With a background in psychology, education, and counseling, I bring together professional knowledge and personal experience to create a safe, compassionate space for children and adults. At NeuroHarmony, my mission is to support individuals in unlocking their full potential—helping them regulate, connect, and thrive through the integration of primary reflex patterns.</p>
+            <p>I believe every person deserves to feel seen, understood, and empowered. Through MNRI®, I aim to guide families on a journey of hope, growth, and harmony.</p>
+          </div>
         </div>
-        <h4>Initial MNRI Assessment</h4>
-        <p>
-          Comprehensive evaluation of reflex patterns and neurological development to create a personalized therapy plan for your child.
-        </p>
-        <ul>
-          <li>Comprehensive reflex evaluation</li>
-          <li>Developmental assessment</li>
-          <li>Personalized treatment plan</li>
-        </ul>
       </div>
-      <div class="service-card">
-        <div class="service-icon green-bg">
-          <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
-            <circle cx="18" cy="18" r="18" fill="#d3f1e5"/>
-            <path d="M18 10v16M13 22l5 4 5-4" stroke="#92b6a7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </div>
-        <h4>Reflex Integration Sessions</h4>
-        <p>
-          Gentle, hands-on therapy sessions that work with your child’s natural reflex patterns to improve development and emotional regulation.
-        </p>
-        <ul>
-          <li>Individual therapy sessions</li>
-          <li>Gentle reflex integration</li>
-          <li>Progress monitoring</li>
-        </ul>
-      </div>
-      <div class="service-card">
-        <div class="service-icon purple-bg">
-          <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
-            <circle cx="18" cy="18" r="18" fill="#e6e0f6"/>
-            <path d="M10 26v-8a8 8 0 0116 0v8" stroke="#b1adc8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </div>
-        <h4>Home Program & Parent Support</h4>
-        <p>
-          Home program guidance and parent workshops to support your child's development between sessions and build family confidence.
-        </p>
-        <ul>
-          <li>Home program support</li>
-          <li>Parent guidance & workshops</li>
-          <li>Ongoing support</li>
-        </ul>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- TESTIMONIALS -->
-  <section class="section testimonials-section" id="testimonials" style="padding: 2rem;">
-    <h2>Testimonials</h2>
-    <p class="testimonial-lead">What families are saying about their MNRI journey</p>
-    <div class="testimonials-container">
-      <!-- Testimonial 1 -->
-      <div class="testimonial-card active">
-        <div class="testimonial-quote">
-          <svg width="50" height="50" viewBox="0 0 100 100" fill="none">
-            <path d="M20 35c0-8 6-15 15-15s15 7 15 15-6 15-15 15c-2 0-4-1-6-2l-5 10h-8l5-10c-1-4-1-8-1-13zm40 0c0-8 6-15 15-15s15 7 15 15-6 15-15 15c-2 0-4-1-6-2l-5 10h-8l5-10c-1-4-1-8-1-13z" fill="#96b1a7" opacity="0.6"/>
-          </svg>
+    <!-- WHAT IS MNRI -->
+    <section class="section" id="mnri">
+      <div class="wrap">
+        <div class="mnri-grid">
+          <div class="card mnri-text">
+            <h2>What is MNRI?</h2>
+            <p>MNRI (Masgutova Neurosensorimotor Reflex Integration) helps rebuild and integrate primary reflex patterns to support development, emotional regulation, and sensory processing.</p>
+            <p>This gentle, evidence-based approach works with the body's natural reflex patterns to improve neurological function, emotional stability, and overall well-being in children with autism, ADHD, and sensory processing differences.</p>
+          </div>
+          <div class="mnri-benefits">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.500-4.800 10-10 10z"/><path d="M2 21c0-3 1.900-5.400 5.100-6C9.500 14.500 12 13 13 12"/></svg>
+            <h3>MNRI Therapy Benefits</h3>
+            <p>Gentle reflex integration that supports natural development, emotional regulation, and sensory processing for lasting positive change.</p>
+          </div>
         </div>
-        <blockquote>
-          <em>
-          "It has been a pleasure coming to your office. My daughter will always light up on different aspects with different visits - not progressing in a linear fashion - as if to surprise us. I felt proud that she would willingly walk up your building stairs. I am grateful to be able to brush her hair without a great fuss of her super sensitivity. We are blessed to have the opportunity to work with you."
-          </em>
-        </blockquote>
-        <div class="testimonial-author">– Parent of daughter with sensory sensitivities</div>
       </div>
+    </section>
 
-      <!-- Testimonial 2 -->
-      <div class="testimonial-card">
-        <div class="testimonial-quote">
-          <svg width="50" height="50" viewBox="0 0 100 100" fill="none">
-            <path d="M20 35c0-8 6-15 15-15s15 7 15 15-6 15-15 15c-2 0-4-1-6-2l-5 10h-8l5-10c-1-4-1-8-1-13zm40 0c0-8 6-15 15-15s15 7 15 15-6 15-15 15c-2 0-4-1-6-2l-5 10h-8l5-10c-1-4-1-8-1-13z" fill="#96b1a7" opacity="0.6"/>
-          </svg>
+    <!-- SERVICES -->
+    <section class="section" id="services">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Our Specialized Services</h2>
+          <p>Comprehensive MNRI therapy programs designed to support children with autism, ADHD, and sensory processing needs.</p>
         </div>
-        <blockquote>
-          <em>
-          "We are blessed to have the opportunity to work with you. Let's keep in touch, I will keep you posted how her journey unfolds."
-          </em>
-        </blockquote>
-        <div class="testimonial-author">– Grateful parent</div>
-      </div>
-
-      <!-- Testimonial 3 -->
-      <div class="testimonial-card">
-        <div class="testimonial-quote">
-          <svg width="50" height="50" viewBox="0 0 100 100" fill="none">
-            <path d="M20 35c0-8 6-15 15-15s15 7 15 15-6 15-15 15c-2 0-4-1-6-2l-5 10h-8l5-10c-1-4-1-8-1-13zm40 0c0-8 6-15 15-15s15 7 15 15-6 15-15 15c-2 0-4-1-6-2l-5 10h-8l5-10c-1-4-1-8-1-13z" fill="#96b1a7" opacity="0.6"/>
-          </svg>
+        <div class="services-grid">
+        <article class="card service-card">
+          <span class="icon-badge pink"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg></span>
+          <h3>Initial MNRI Assessment</h3>
+          <p>Comprehensive evaluation of reflex patterns and neurological development to create a personalized therapy plan for your child.</p>
+          <ul>
+            <li>Comprehensive reflex evaluation</li>
+            <li>Developmental assessment</li>
+            <li>Personalized treatment plan</li>
+          </ul>
+        </article>
+        <article class="card service-card">
+          <span class="icon-badge green"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21.2l7.8-7.7 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg></span>
+          <h3>Reflex Integration Sessions</h3>
+          <p>Gentle, hands-on therapy sessions that work with your child’s natural reflex patterns to improve development and emotional regulation.</p>
+          <ul>
+            <li>Individual therapy sessions</li>
+            <li>Gentle reflex integration</li>
+            <li>Progress monitoring</li>
+          </ul>
+        </article>
+        <article class="card service-card">
+          <span class="icon-badge purple"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m3 10 9-7 9 7v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22v-9h6v9"/></svg></span>
+          <h3>Home Program &amp; Parent Support</h3>
+          <p>Home program guidance and parent workshops to support your child's development between sessions and build family confidence.</p>
+          <ul>
+            <li>Home program support</li>
+            <li>Parent guidance &amp; workshops</li>
+            <li>Ongoing support</li>
+          </ul>
+        </article>
         </div>
-        <blockquote>
-          <em>
-          "Thank you for everything. I really appreciate how kindly and beautifully you helped me. You have such a good heart — you truly make a difference to others, and you can be proud of your wonderful qualities. We are so grateful for you."
-          </em>
-        </blockquote>
-        <div class="testimonial-author">– Appreciative family</div>
       </div>
+    </section>
 
-      <!-- Testimonial 4 -->
-      <div class="testimonial-card">
-        <div class="testimonial-quote">
-          <svg width="50" height="50" viewBox="0 0 100 100" fill="none">
-            <path d="M20 35c0-8 6-15 15-15s15 7 15 15-6 15-15 15c-2 0-4-1-6-2l-5 10h-8l5-10c-1-4-1-8-1-13zm40 0c0-8 6-15 15-15s15 7 15 15-6 15-15 15c-2 0-4-1-6-2l-5 10h-8l5-10c-1-4-1-8-1-13z" fill="#96b1a7" opacity="0.6"/>
-          </svg>
+    <!-- TESTIMONIALS -->
+    <section class="section" id="testimonials">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Testimonials</h2>
+          <p>What families are saying about their MNRI journey</p>
         </div>
-        <blockquote>
-          <em>
-          "Natasha has been a blessing. My son is calmer and more focused since starting MNRI."
-          </em>
-        </blockquote>
-        <div class="testimonial-author">– Parent of 5-year-old with SPD</div>
-      </div>
-
-      <!-- Navigation -->
-      <div class="testimonial-navigation">
-        <button class="testimonial-nav-btn" id="prevBtn">‹</button>
-        <div class="testimonial-dots">
-          <span class="testimonial-dot active" data-slide="0"></span>
-          <span class="testimonial-dot" data-slide="1"></span>
-          <span class="testimonial-dot" data-slide="2"></span>
-          <span class="testimonial-dot" data-slide="3"></span>
-        </div>
-        <button class="testimonial-nav-btn" id="nextBtn">›</button>
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section class="section contact-section" id="contact" style="padding: 2rem;">
-    <h2>Contact Us</h2>
-    <p class="contact-lead">Ready to begin your journey? We're here to help.</p>
-    <div class="contact-row">
-      <div class="contact-details">
-        <div class="contact-method">
-          <span class="contact-icon pink-bg">
-            <svg width="28" height="28" fill="none" viewBox="0 0 28 28">
-              <circle cx="14" cy="14" r="14" fill="#f1d3dc"/>
-              <path d="M18.5 16.9c-.4-.3-1.3-.8-2.2-1.1-.4-.1-.8-.1-1.2.1l-.7.4c-.2.1-.5.1-.7-.1l-2.4-2.4c-.2-.2-.2-.5-.1-.7l.4-.7c.2-.4.2-.8.1-1.2-.3-.9-.8-1.8-1.1-2.2-.3-.4-.8-.5-1.2-.3l-1 .6c-.8.5-1.3 1.4-1.3 2.4 0 4.4 3.6 8 8 8 1-.1 1.9-.6 2.4-1.3l.6-1c.2-.4.1-.9-.3-1.2z" fill="#a594a8"/>
-            </svg>
-          </span>
-          <div>
-            <div class="contact-title">Phone</div>
-            <div class="contact-info">
-              <a href="tel:0722149650">072 214 9650</a>
+        <div class="panel testimonials">
+          <div class="testimonial-slides" aria-live="polite">
+        <figure class="testimonial-card">
+          <blockquote><p>“It has been a pleasure coming to your office. My daughter will always light up on different aspects with different visits - not progressing in a linear fashion - as if to surprise us. I felt proud that she would willingly walk up your building stairs. I am grateful to be able to brush her hair without a great fuss of her super sensitivity. We are blessed to have the opportunity to work with you.”</p></blockquote>
+          <figcaption>Parent of daughter with sensory sensitivities</figcaption>
+        </figure>
+        <figure class="testimonial-card">
+          <blockquote><p>“We are blessed to have the opportunity to work with you. Let's keep in touch, I will keep you posted how her journey unfolds.”</p></blockquote>
+          <figcaption>Grateful parent</figcaption>
+        </figure>
+        <figure class="testimonial-card">
+          <blockquote><p>“Thank you for everything. I really appreciate how kindly and beautifully you helped me. You have such a good heart — you truly make a difference to others, and you can be proud of your wonderful qualities. We are so grateful for you.”</p></blockquote>
+          <figcaption>Appreciative family</figcaption>
+        </figure>
+        <figure class="testimonial-card">
+          <blockquote><p>“Natasha has been a blessing. My son is calmer and more focused since starting MNRI.”</p></blockquote>
+          <figcaption>Parent of 5-year-old with SPD</figcaption>
+        </figure>
+          </div>
+          <div class="testimonial-nav">
+            <button type="button" class="arrow" data-step="-1" aria-label="Previous testimonial"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m15 18-6-6 6-6"/></svg></button>
+            <div class="dots">
+              <button type="button" class="dot" aria-label="Testimonial 1 of 4"></button><button type="button" class="dot" aria-label="Testimonial 2 of 4"></button><button type="button" class="dot" aria-label="Testimonial 3 of 4"></button><button type="button" class="dot" aria-label="Testimonial 4 of 4"></button>
             </div>
-          </div>
-        </div>
-        <div class="contact-method">
-          <span class="contact-icon green-bg">
-            <svg width="28" height="28" fill="none" viewBox="0 0 28 28">
-              <circle cx="14" cy="14" r="14" fill="#d3f1e5"/>
-              <path d="M6 10c0-1.1.9-2 2-2h12c1.1 0 2 .9 2 2v8c0 1.1-.9 2-2 2H8c-1.1 0-2-.9-2-2v-8z" fill="#92b6a7"/>
-              <path d="M6 10l8 5 8-5" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </span>
-          <div>
-            <div class="contact-title">Email</div>
-            <div class="contact-info">
-              <a href="mailto:neuroharmony@outlook.com">neuroharmony@outlook.com</a>
-            </div>
-          </div>
-        </div>
-        <div class="contact-method">
-          <span class="contact-icon purple-bg">
-            <svg width="28" height="28" fill="none" viewBox="0 0 28 28">
-              <circle cx="14" cy="14" r="14" fill="#e6e0f6"/>
-              <path d="M14 6c-3.3 0-6 2.7-6 6 0 4.5 6 10 6 10s6-5.5 6-10c0-3.3-2.7-6-6-6z" fill="#b1adc8"/>
-              <circle cx="14" cy="12" r="2" fill="#fff"/>
-            </svg>
-          </span>
-          <div>
-            <div class="contact-title">Location</div>
-            <div class="contact-info">First Floor, Suite 101, 62 Glenwood Rd<br>Lynnwood Glen, Pretoria</div>
+            <button type="button" class="arrow" data-step="1" aria-label="Next testimonial"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg></button>
           </div>
         </div>
       </div>
-      <form class="contact-form" action="https://formspree.io/f/xvgpgpjp" method="POST">
-        <div class="form-row">
-          <div>
-            <label for="name">Name *</label>
-            <input type="text" id="name" name="name" required placeholder="Your full name">
-          </div>
-          <div>
-            <label for="phone">Phone</label>
-            <input type="tel" id="phone" name="phone" placeholder="Your phone number">
-          </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Contact Us</h2>
+          <p>Ready to begin your journey? We're here to help.</p>
         </div>
-        <label for="email">Email *</label>
-        <input type="email" id="email" name="email" required placeholder="your.email@example.com">
-        <label for="message">Message</label>
-        <textarea id="message" name="message" rows="3" placeholder="Tell us about your needs and how we can help..."></textarea>
-        <button type="submit" class="main-btn green-btn">Send Message</button>
-      </form>
-    </div>
-  </section>
+        <div class="contact-grid">
+          <div class="card contact-details">
+            <a class="contact-method" href="tel:+27722149650">
+              <span class="icon-badge pink"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span>
+              <span><strong>Phone</strong>072 214 9650</span>
+            </a>
+            <a class="contact-method" href="mailto:neuroharmony@outlook.com">
+              <span class="icon-badge green"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span>
+              <span><strong>Email</strong>neuroharmony@<wbr>outlook.com</span>
+            </a>
+            <a class="contact-method" href="https://www.google.com/maps/search/?api=1&amp;query=62+Glenwood+Rd%2C+Lynnwood+Glen%2C+Pretoria" target="_blank" rel="noopener">
+              <span class="icon-badge purple"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+              <span><strong>Location</strong>First Floor, Suite 101, 62 Glenwood Rd<br>Lynnwood Glen, Pretoria<em>Open in Google Maps</em></span>
+            </a>
+          </div>
+          <form class="card contact-form" action="https://formspree.io/f/xvgpgpjp" method="POST">
+            <div class="form-row">
+              <div>
+                <label for="name">Name *</label>
+                <input type="text" id="name" name="name" autocomplete="name" required placeholder="Your full name">
+              </div>
+              <div>
+                <label for="phone">Phone</label>
+                <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="Your phone number">
+              </div>
+            </div>
+            <label for="email">Email *</label>
+            <input type="email" id="email" name="email" autocomplete="email" required placeholder="your.email@example.com">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell us about your needs and how we can help…"></textarea>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
 
   <!-- FOOTER -->
-  <footer>
-    <div class="footer-inner">
-      &copy; 2025 NeuroHarmony. All rights reserved.
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <p class="footer-name">NeuroHarmony</p>
+        <p>Empowering Growth, Embracing Change</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#mnri">What is MNRI?</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <address>
+        <a href="tel:+27722149650">072 214 9650</a>
+        <a href="mailto:neuroharmony@outlook.com">neuroharmony@outlook.com</a>
+        <span>62 Glenwood Rd, Lynnwood Glen, Pretoria</span>
+      </address>
     </div>
+    <p class="wrap footer-legal">&copy; <span id="year">2026</span> NeuroHarmony. All rights reserved.</p>
   </footer>
 
   <script src="script.js"></script>
 </body>
 </html>
-

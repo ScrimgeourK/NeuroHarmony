@@ -371,15 +371,11 @@ h3 { font-size: 1.2rem; }
 .faq details[open] { padding-bottom: 20px; }
 
 /* Footer */
-.site-footer { margin-top: 40px; padding: 44px 0 22px; background: var(--slate); color: #eef2f5; }
-.footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 32px; }
-.footer-name { font: 700 1.3rem var(--heading); }
-.site-footer a { color: inherit; text-decoration: none; }
-.site-footer a:hover { text-decoration: underline; }
-.footer-links { display: grid; grid-template-columns: auto auto; gap: 0 36px; }
-.footer-links a, .site-footer address a { display: inline-block; padding: 5px 0; }
-.site-footer address { display: flex; flex-direction: column; align-items: flex-start; font-style: normal; }
-.footer-legal { margin-top: 28px; font-size: 0.9375rem; }
+.site-footer { margin-top: 40px; padding: 16px 0; background: var(--slate); color: #eef2f5; font-size: 0.9375rem; }
+.footer-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 32px; }
+.footer-links { display: flex; flex-wrap: wrap; gap: 0 22px; }
+.footer-links a { display: inline-block; padding: 8px 0; color: inherit; text-decoration: none; }
+.footer-links a:hover { text-decoration: underline; }
 
 /* Tablet and phone */
 @media (max-width: 1060px) {
@@ -440,7 +436,8 @@ h3 { font-size: 1.2rem; }
   .contact-method { gap: 14px; padding: 14px 12px; }
   .form-row { grid-template-columns: 1fr; }
   .contact-form .btn { width: 100%; }
-  .footer-inner { flex-direction: column; }
+  .footer-inner { flex-direction: column-reverse; text-align: center; }
+  .footer-links { justify-content: center; }
 }
 
 @media (prefers-reduced-motion: reduce) {

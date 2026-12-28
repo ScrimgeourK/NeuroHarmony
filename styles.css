@@ -244,6 +244,23 @@ h3 { font-size: 1.2rem; }
   transform: rotate(-45deg);
 }
 
+/* Links to the information pages */
+.topic-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.topic-grid a {
+  display: block;
+  height: 100%;
+  padding: 22px;
+  background: rgba(255, 255, 255, 0.95);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  color: var(--text);
+  text-decoration: none;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+.topic-grid a:hover { background: var(--sage-soft); border-color: var(--sage); }
+.topic-grid strong { display: block; margin-bottom: 6px; font-family: var(--heading); color: var(--sage-deep); text-decoration: underline; text-underline-offset: 4px; }
+
 /* Testimonials */
 .testimonials { max-width: 820px; margin: 0 auto; text-align: center; }
 .testimonial-slides { display: grid; gap: 36px; }
@@ -353,10 +370,6 @@ h3 { font-size: 1.2rem; }
 .faq summary:hover { color: var(--sage-deep); }
 .faq details[open] { padding-bottom: 20px; }
 
-/* Draft markers, shown only on pages waiting for approval */
-.draft-bar { padding: 8px 20px; background: #fdf0c8; color: #5c4710; font-weight: 700; text-align: center; }
-.draft-note { margin-top: 14px; padding: 12px 16px; border-radius: 10px; background: #fdf0c8; color: #5c4710; }
-
 /* Footer */
 .site-footer { margin-top: 40px; padding: 44px 0 22px; background: var(--slate); color: #eef2f5; }
 .footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 32px; }
@@ -408,6 +421,7 @@ h3 { font-size: 1.2rem; }
   .site-nav li a { padding: 12px 4px; font-size: 1.125rem; border-bottom: 1px solid var(--line); border-radius: 0; }
 
   .services-grid { grid-template-columns: 1fr; }
+  .topic-grid { grid-template-columns: 1fr 1fr; }
   .contact-grid { grid-template-columns: 1fr; }
   .page-grid { grid-template-columns: minmax(0, 1fr); }
 }
@@ -421,7 +435,7 @@ h3 { font-size: 1.2rem; }
   .about-panel, .mnri-grid { grid-template-columns: 1fr; }
   .about-photo { order: 0; max-width: 340px; margin: 0 auto; }
   .hero-text::before { inset: -20px 0; }
-  .two-lists { grid-template-columns: 1fr; }
+  .two-lists, .topic-grid { grid-template-columns: 1fr; }
   .contact-details { padding: 8px; }
   .contact-method { gap: 14px; padding: 14px 12px; }
   .form-row { grid-template-columns: 1fr; }

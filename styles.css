@@ -329,6 +329,11 @@ h3 { font-size: 1.2rem; }
   border-color: var(--sage-deep);
 }
 
+.contact-form .btn:disabled { opacity: 0.7; cursor: default; }
+.form-status:not(:empty) { margin-top: 16px; padding: 12px 16px; border-radius: 10px; font-weight: 700; }
+.form-status.success { background: var(--sage-soft); color: var(--sage-darker); }
+.form-status.error { background: var(--blush-soft); color: #8a4258; }
+
 /* Information pages */
 .page-intro { padding: clamp(32px, 5vw, 64px) 0 clamp(24px, 3vw, 40px); text-align: center; }
 .page-intro .wrap { max-width: 760px; }
